@@ -21,7 +21,7 @@ print(time)
 
 selected_subjects = np.random.choice(signals.shape[1], size=3, replace = False)
 print(selected_subjects)
-'''
+
 fig, axes = plt.subplots(3,1)
 
 colours  =["Blue", "Green", "Purple"]
@@ -36,7 +36,7 @@ for i, subject in enumerate(selected_subjects):
 
 plt.tight_layout()
 plt.show()
-'''
+
 
 
 #PART B
